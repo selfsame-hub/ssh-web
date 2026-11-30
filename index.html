@@ -22,7 +22,7 @@
                 <li><a href="./index.html" class="active">Produtos</a></li>
                 <li><a href="./src/pages/calculator.html" class="active">Calculadora de Churrasco</a></li>
                 <li><a href="./src/pages/orders.html" class="active">Meus Pedidos</a></li>
-                <li><a href="./src/pages/cart.html"class="active">Carrinho</a></li>
+                <li><a href="./src/pages/cart.html" class="active">Carrinho</a></li>
             </ul>
         </nav>
 
@@ -33,6 +33,501 @@
             </nav>
         </div>
     </header>
+
+    <main class="catalogo-main">
+        <section class="hero-catalogo" aria-labelledby="titulo-catalogo">
+            <div class="container">
+                <p class="hero-subtitulo">
+                    Carnes nobres selecionadas, fracionamento sob medida e entrega rápida para sua casa
+                    ou churrasco. Rastreabilidade ponta a ponta do produtor à sua mesa.
+                </p>
+
+                <h1 id="titulo-catalogo" class="hero-titulo">
+                    Encontre os melhores cortes para<br />
+                    o seu pedido
+                </h1>
+
+                <form class="busca-form" role="search" aria-label="Buscar cortes e carnes">
+                    <div class="busca-campo-wrapper">
+                        <img src="./src/assets/image/icon.search.svg" alt="Ícone de lupa" class="busca-icone-img"
+                            aria-label="Ícone de busca"
+                            aria-description="Ícone decorativo de lupa ao lado do campo de pesquisa de cortes" />
+                        <label for="campo-busca" class="sr-only">
+                            Buscar cortes, carnes nobres, linguiças artesanais
+                        </label>
+                        <input id="campo-busca" type="search" class="busca-input"
+                            placeholder="Buscar cortes, carnes nobres, linguiças artesanais..." />
+                    </div>
+                    <button type="submit" class="btn-buscar">
+                        <span>Buscar</span>
+                        <img src="./src/assets/image/arrow-right.svg" alt="Seta para a direita" class="btn-icone-img"
+                            aria-label="Executar busca" aria-description="Seta indicando envio do termo de busca" />
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <nav class="filtros-categorias" aria-label="Categorias de cortes">
+            <div class="container">
+                <ul class="filtros-lista" role="tablist">
+                    <li role="presentation">
+                        <button type="button" class="filtro-pill ativo" role="tab" aria-selected="true">
+                            Todos os Cortes
+                        </button>
+                    </li>
+                    <li role="presentation">
+                        <button type="button" class="filtro-pill" role="tab" aria-selected="false">
+                            Bovinos
+                        </button>
+                    </li>
+                    <li role="presentation">
+                        <button type="button" class="filtro-pill" role="tab" aria-selected="false">
+                            Cortes Nobres
+                        </button>
+                    </li>
+                    <li role="presentation">
+                        <button type="button" class="filtro-pill" role="tab" aria-selected="false">
+                            Churrasco
+                        </button>
+                    </li>
+                    <li role="presentation">
+                        <button type="button" class="filtro-pill" role="tab" aria-selected="false">
+                            Aves
+                        </button>
+                    </li>
+                    <li role="presentation">
+                        <button type="button" class="filtro-pill" role="tab" aria-selected="false">
+                            Suínos
+                        </button>
+                    </li>
+                    <li role="presentation">
+                        <button type="button" class="filtro-pill" role="tab" aria-selected="false">
+                            Especiais do Dia
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <section class="vitrine-cortes" aria-labelledby="titulo-vitrine">
+            <div class="container">
+                <header class="vitrine-header">
+                    <div class="vitrine-titulos">
+                        <div class="vitrine-titulo-linha">
+                            <h2 id="titulo-vitrine" class="vitrine-titulo">
+                                Cortes • Seleção de Qualidade
+                            </h2>
+                            <span class="vitrine-contador">6 itens ativos</span>
+                        </div>
+                        <p class="vitrine-descricao">
+                            Pesagem real garantida no ato do despacho com selo antifalsificação
+                        </p>
+                    </div>
+
+                    <div class="ordenacao-controle">
+                        <label for="ordenar-por" class="ordenacao-label">Ordenar:</label>
+                        <select id="ordenar-por" class="ordenacao-select">
+                            <option value="populares" selected>Mais Populares</option>
+                            <option value="menor-preco">Menor preço</option>
+                            <option value="maior-preco">Maior preço</option>
+                        </select>
+                    </div>
+                </header>
+
+                <div class="grade-produtos">
+                    <article class="card-produto">
+                        <figure class="card-midia">
+                            <img src="./src/assets/image/culotte-steak.svg"
+                                alt="Picanha Nobre Bovina fatiada sobre tábua de madeira" class="card-imagem"
+                                aria-label="Foto da Picanha Nobre Bovina"
+                                aria-description="Corte de picanha bovina raça Angus com camada uniforme de gordura e fatias altas sobre tábua" />
+                        </figure>
+
+                        <div class="card-corpo">
+                            <div class="card-meta-topo">
+                                <span class="card-categoria">BOVINO • RAÇA ANGUS</span>
+                                <span class="card-destaque-topo">Porção Sugerida: 1.2kg</span>
+                            </div>
+
+                            <h3 class="card-titulo">Picanha Nobre Bovina</h3>
+
+                            <p class="card-descricao">
+                                Capa de gordura uniforme, maciez extrema. Seleção manual rigorosa com
+                                maturação equilibrada para o...
+                            </p>
+
+                            <dl class="card-especificacoes">
+                                <div class="spec-item">
+                                    <dt class="spec-rotulo">Espessura de Corte:</dt>
+                                    <dd class="spec-valor">Bifes Altos (2 Dedos)</dd>
+                                </div>
+                                <div class="spec-item spec-item--direita">
+                                    <dt class="sr-only">Peso aproximado</dt>
+                                    <dd class="spec-valor">1.0 kg</dd>
+                                </div>
+                            </dl>
+
+                            <footer class="card-rodape">
+                                <div class="card-preco">
+                                    <span class="preco-rotulo">VALOR UNITÁRIO</span>
+                                    <p class="preco-valor">
+                                        R$ 69,90<span class="preco-unidade">/kg</span>
+                                    </p>
+                                </div>
+
+                                <button type="button" class="btn-acao btn-acao--primario">
+                                    <img src="./src/assets/image/cart-plus.svg" alt="Carrinho de compras" class="btn-icone-img"
+                                        aria-label="Ícone de carrinho"
+                                        aria-description="Ícone de carrinho para escolher o peso da Picanha Nobre Bovina" />
+                                    <span>Adicionar</span>
+                                </button>
+                            </footer>
+                        </div>
+                    </article>
+
+                    <article class="card-produto">
+                        <figure class="card-midia">
+                            <img src="./src/assets/image/plate-ribs.svg"
+                                alt="Costela Angus Ripa crua com camadas de gordura entremeada" class="card-imagem"
+                                aria-label="Foto da Costela Angus Ripa"
+                                aria-description="Peça de costela bovina Angus cortada em ripa com gordura entremeada para assados longos" />
+                        </figure>
+
+                        <div class="card-corpo">
+                            <div class="card-meta-topo">
+                                <span class="card-categoria">BOVINO • COSTELAR</span>
+                                <span class="card-destaque-topo">Ideal para fogo de chão</span>
+                            </div>
+
+                            <h3 class="card-titulo">Costela Angus Ripa</h3>
+
+                            <p class="card-descricao">
+                                Ideal para assados longos. Entrecortada com teor equilibrado de gordura
+                                entremeada que desmancha ao...
+                            </p>
+
+                            <dl class="card-especificacoes">
+                                <div class="spec-item">
+                                    <dt class="spec-rotulo">Preparo:</dt>
+                                    <dd class="spec-valor">4 a 6 horas</dd>
+                                </div>
+                                <div class="spec-item spec-item--direita">
+                                    <dt class="sr-only">Tipo de corte</dt>
+                                    <dd class="spec-valor">Corte em Ripa</dd>
+                                </div>
+                            </dl>
+
+                            <footer class="card-rodape">
+                                <div class="card-preco">
+                                    <span class="preco-rotulo">VALOR POR QUILO</span>
+                                    <p class="preco-valor">
+                                        R$ 48,50<span class="preco-unidade">/kg</span>
+                                    </p>
+                                </div>
+
+                                <button type="button" class="btn-acao btn-acao--primario">
+                                    <img src="./src/assets/image/cart-plus.svg" alt="Carrinho de compras" class="btn-icone-img"
+                                        aria-label="Ícone de carrinho"
+                                        aria-description="Ícone de carrinho para adicionar Costela Angus Ripa ao pedido" />
+                                    <span>Adicionar</span>
+                                </button>
+                            </footer>
+                        </div>
+                    </article>
+
+                    <article class="card-produto">
+                        <figure class="card-midia">
+                            <img src="./src/assets/image/ribeye.svg"
+                                alt="Bife de Ancho Prime Premium com alto nível de marmoreio" class="card-imagem"
+                                aria-label="Foto do Ancho Prime Premium"
+                                aria-description="Corte alto de bife de ancho prime com marmoreio intenso e textura macia" />
+                        </figure>
+
+                        <div class="card-corpo">
+                            <div class="card-meta-topo">
+                                <span class="card-categoria">CORTES NOBRES • PRIME</span>
+                                <span class="card-destaque-topo">Marmoreio Nível 6+</span>
+                            </div>
+
+                            <h3 class="card-titulo">Ancho Prime Premium</h3>
+
+                            <p class="card-descricao">
+                                Marmoreio nível 6+, corte alto. Textura amanteigada que derrete ao contato
+                                com a grelha em braseiro forte.
+                            </p>
+
+                            <dl class="card-especificacoes">
+                                <div class="spec-item">
+                                    <dt class="spec-rotulo">Espessura:</dt>
+                                    <dd class="spec-valor">35mm</dd>
+                                </div>
+                                <div class="spec-item spec-item--direita">
+                                    <dt class="sr-only">Peso médio por bife</dt>
+                                    <dd class="spec-valor">± 400g / bife</dd>
+                                </div>
+                            </dl>
+
+                            <footer class="card-rodape">
+                                <div class="card-preco">
+                                    <span class="preco-rotulo">VALOR POR QUILO</span>
+                                    <p class="preco-valor">
+                                        R$ 89,90<span class="preco-unidade">/kg</span>
+                                    </p>
+                                </div>
+
+                                <button type="button" class="btn-acao btn-acao--primario">
+                                    <img src="./src/assets/image/cart-plus.svg" alt="Carrinho de compras" class="btn-icone-img"
+                                        aria-label="Ícone de carrinho"
+                                        aria-description="Ícone de carrinho para adicionar Ancho Prime Premium ao pedido" />
+                                    <span>Adicionar</span>
+                                </button>
+                            </footer>
+                        </div>
+                    </article>
+
+                    <article class="card-produto">
+                        <figure class="card-midia">
+                            <img src="./src/assets/image/pork-sausage.svg"
+                                alt="Linguiça Artesanal de Pernil em bandeja" class="card-imagem"
+                                aria-label="Foto da Linguiça Artesanal de Pernil"
+                                aria-description="Gomos de linguiça artesanal feita com carne suína de pernil e ervas finas" />
+                        </figure>
+
+                        <div class="card-corpo">
+                            <div class="card-meta-topo">
+                                <span class="card-categoria">CHARCUTARIA • SUÍNO</span>
+                                <span class="card-destaque-topo">100% Carne de Pernil</span>
+                            </div>
+
+                            <h3 class="card-titulo">Linguiça Artesanal de Pernil</h3>
+
+                            <p class="card-descricao">
+                                Tempero suave com ervas finas. Produção diária sem conservantes químicos
+                                agressivos, preservando a umidade...
+                            </p>
+
+                            <dl class="card-especificacoes">
+                                <div class="spec-item">
+                                    <dt class="sr-only">Ingredientes</dt>
+                                    <dd class="spec-valor">Ervas Frescas Selecionadas</dd>
+                                </div>
+                                <div class="spec-item spec-item--direita">
+                                    <dt class="sr-only">Tamanho dos gomos</dt>
+                                    <dd class="spec-valor">Gomos de 12cm</dd>
+                                </div>
+                            </dl>
+
+                            <footer class="card-rodape">
+                                <div class="card-preco">
+                                    <span class="preco-rotulo">VALOR POR QUILO</span>
+                                    <p class="preco-valor">
+                                        R$ 34,90<span class="preco-unidade">/kg</span>
+                                    </p>
+                                </div>
+
+                                <button type="button" class="btn-acao btn-acao--primario">
+                                    <img src="./src/assets/image/cart-plus.svg" alt="Carrinho de compras" class="btn-icone-img"
+                                        aria-label="Ícone de carrinho"
+                                        aria-description="Ícone de carrinho para adicionar Linguiça Artesanal de Pernil ao pedido" />
+                                    <span>Adicionar</span>
+                                </button>
+                            </footer>
+                        </div>
+                    </article>
+
+                    <article class="card-produto">
+                        <figure class="card-midia">
+                            <img src="./src/assets/image/flank-steak.svg" alt="Fraldinha Especial cortada na grelha"
+                                class="card-imagem" aria-label="Foto da Fraldinha Especial"
+                                aria-description="Corte de fraldinha bovina especial com fibras macias e alta suculência" />
+                        </figure>
+
+                        <div class="card-corpo">
+                            <div class="card-meta-topo">
+                                <span class="card-categoria">BOVINO • CHURRASCO</span>
+                                <span class="card-destaque-topo">Rápido Ponto</span>
+                            </div>
+
+                            <h3 class="card-titulo">Fraldinha Especial</h3>
+
+                            <p class="card-descricao">
+                                Fibras macias e sabor intenso. Extremamente versátil tanto para a grelha
+                                em alta temperatura quanto para o forno.
+                            </p>
+
+                            <dl class="card-especificacoes">
+                                <div class="spec-item">
+                                    <dt class="sr-only">Suculência</dt>
+                                    <dd class="spec-valor">Suculência Alta</dd>
+                                </div>
+                                <div class="spec-item spec-item--direita">
+                                    <dt class="sr-only">Peso médio da peça</dt>
+                                    <dd class="spec-valor">Peça de ± 1.1kg</dd>
+                                </div>
+                            </dl>
+
+                            <footer class="card-rodape">
+                                <div class="card-preco">
+                                    <span class="preco-rotulo">VALOR POR QUILO</span>
+                                    <p class="preco-valor">
+                                        R$ 42,90<span class="preco-unidade">/kg</span>
+                                    </p>
+                                </div>
+
+                                <button type="button" class="btn-acao btn-acao--primario">
+                                    <img src="./src/assets/image/cart-plus.svg" alt="Carrinho de compras" class="btn-icone-img"
+                                        aria-label="Ícone de carrinho"
+                                        aria-description="Ícone de carrinho para adicionar Fraldinha Especial ao pedido" />
+                                    <span>Adicionar</span>
+                                </button>
+                            </footer>
+                        </div>
+                    </article>
+
+                    <article class="card-produto card-produto--indisponivel">
+                        <figure class="card-midia">
+                            <img src="./src/assets/image/dry-aged-T-bone-steak.svg"
+                                alt="T-Bone Dry Aged 30 Dias em câmara de maturação" class="card-imagem"
+                                aria-label="Foto do T-Bone Dry Aged 30 Dias"
+                                aria-description="Corte T-Bone maturado a seco por 30 dias em câmara climatizada; produto atualmente indisponível" />
+                        </figure>
+
+                        <div class="card-corpo">
+                            <div class="card-meta-topo">
+                                <span class="card-categoria">ESPECIAL • DRY AGED</span>
+                                <span class="card-destaque-topo">Maturado a Seco</span>
+                            </div>
+
+                            <h3 class="card-titulo">T-Bone Dry Aged 30 Dias</h3>
+
+                            <p class="card-descricao">
+                                Lote especial maturado a seco com controle estrito de umidade e temperatura.
+                                Notas concentradas de avelã e...
+                            </p>
+
+                            <dl class="card-especificacoes">
+                                <div class="spec-item">
+                                    <dt class="sr-only">Disponibilidade</dt>
+                                    <dd class="spec-valor">Avise-me quando pronto</dd>
+                                </div>
+                                <div class="spec-item spec-item--direita">
+                                    <dt class="sr-only">Alerta</dt>
+                                    <dd class="spec-valor">Ativar Alerta</dd>
+                                </div>
+                            </dl>
+
+                            <footer class="card-rodape">
+                                <div class="card-preco">
+                                    <span class="preco-rotulo">VALOR POR QUILO</span>
+                                    <p class="preco-valor">
+                                        R$ 119,00<span class="preco-unidade">/kg</span>
+                                    </p>
+                                </div>
+
+                                <button type="button" class="btn-acao btn-acao--indisponivel" disabled>
+                                    <img src="./src/assets/image/eye-off.svg" alt="Ícone de bloqueio" class="btn-icone-img"
+                                        aria-label="Produto indisponível"
+                                        aria-description="Ícone de relógio indicando que o corte T-Bone Dry Aged está temporariamente indisponível" />
+                                    <span>Indisponível</span>
+                                </button>
+                            </footer>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="beneficios-secao" aria-label="Garantias e diferenciais">
+            <div class="container">
+                <ul class="beneficios-lista">
+                    <li class="beneficio-item">
+                        <img src="./src/assets/image/snowflake.svg" alt="Ícone de floco de neve" class="beneficio-icone-img"
+                            aria-label="Cadeia de frio controlada"
+                            aria-description="Ícone representando controle térmico rigoroso durante o preparo e transporte" />
+                        <div class="beneficio-texto">
+                            <h2 class="beneficio-titulo">Cadeia de Frio 100% Controlada</h2>
+                            <p class="beneficio-descricao">
+                                Seu pedido é manipulado em ambiente climatizado a 10°C e transportado em caixas
+                                térmicas lacradas.
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="beneficio-item">
+                        <img src="./src/assets/image/griddy-icon.svg" alt="Ícone de faca de açougue"
+                            class="beneficio-icone-img" aria-label="Corte sob demanda"
+                            aria-description="Ícone representando fatiamento personalizado feito após a confirmação do pedido" />
+                        <div class="beneficio-texto">
+                            <h2 class="beneficio-titulo">Corte Sob Demanda Especializado</h2>
+                            <p class="beneficio-descricao">
+                                Escolha a espessura em milímetros ou o padrão de fatiamento. O açougueiro
+                                corta após a confirmação do pedido.
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="beneficio-item">
+                        <img src="./src/assets/image/check-circle.svg" alt="Ícone de escudo de verificação"
+                            class="beneficio-icone-img" aria-label="Pesagem transparente com QR Code"
+                            aria-description="Ícone representando garantia de peso real e rastreabilidade via código QR na etiqueta" />
+                        <div class="beneficio-texto">
+                            <h2 class="beneficio-titulo">Pesagem Transparente com QR Code</h2>
+                            <p class="beneficio-descricao">
+                                A etiqueta da embalagem traz o peso exato com código rastreador da carcaça e
+                                data de abate.
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape-principal">
+        <div class="container">
+            <div class="rodape-grade">
+                <div class="rodape-marca">
+                    <a href="/" class="rodape-logo" aria-label="Selfsamehub Carnes Nobres - Página inicial">
+                        <img src="./src/assets/image/logo-ssh.svg" alt="Logotipo Selfsamehub" class="rodape-logo-img"
+                            aria-label="Logotipo Selfsamehub Carnes Nobres"
+                            aria-description="Marca institucional Selfsamehub Carnes Nobres" />
+                    </a>
+                    <p class="rodape-bio">
+                        Boutique de carnes nobres e centro de corte frigorífico especializado em genética
+                        premium, dry-aging rigoroso e cortes sob demanda com certificação sanitária
+                        integral.
+                    </p>
+                </div>
+
+                <nav class="rodape-coluna" aria-labelledby="rodape-nav-titulo">
+                    <h2 id="rodape-nav-titulo" class="rodape-coluna-titulo">NAVEGAÇÃO</h2>
+                    <ul class="rodape-links">
+                        <li><a href="/catalogo">Catálogo de Carnes</a></li>
+                        <li><a href="/calculadora-churrasco">Calculadora de Churrasco</a></li>
+                        <li><a href="/cortes-pesagem">Cortes &amp; Pesagem Ativa</a></li>
+                        <li><a href="/lotes-rastreamento">Lotes &amp; Rastreamento</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="rodape-coluna" aria-labelledby="rodape-legal-titulo">
+                    <h2 id="rodape-legal-titulo" class="rodape-coluna-titulo">CONFORMIDADE &amp; LEGAL</h2>
+                    <ul class="rodape-links">
+                        <li><a href="/termos">Termos de Serviço</a></li>
+                        <li><a href="/privacidade-lgpd">Privacidade &amp; LGPD</a></li>
+                        <li><a href="/certificacao-sif">Certificação Sanitária SIF</a></li>
+                        <li><a href="/cadeia-fria">Cadeia Fria &amp; Logística</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="rodape-base">
+                <p class="rodape-copyright">
+                    © 2024 Selfsamehub Carnes Nobres S/A. Todos os direitos reservados. CNPJ
+                    00.000.000/0001-00.
+                </p>
+            </div>
+        </div>
+    </footer>
 </body>
 
 </html>
