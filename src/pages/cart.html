@@ -4,35 +4,231 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Selfsame-hub</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link rel="icon" type="logo-ssh" href="./src/assets/image/logo-ssh.svg">
+    <meta name="theme-color" content="#fcf9f8">
+    <title>Meu Carrinho | Selfsame-hub</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/image/logo-ssh.svg">
     <link rel="stylesheet" href="../css/cart.css">
+    <script src="../js/cart.js" defer></script>
 </head>
 
 <body>
     <header class="main-header">
-        <div class="logo-area">
-            <img src="../assets/image/logo-ssh.svg" alt="Logo da empresa" class="logo-img">
-        </div>
+        <a class="logo-area" href="../../index.html" aria-label="Selfsame-hub — início">
+            <img src="../assets/image/logo-ssh.svg" alt="Selfsame-hub" class="logo-img">
+        </a>
 
-        <nav class="nav-links">
+        <nav class="nav-links" aria-label="Navegação principal">
             <ul>
                 <li><a href="./about.html">Sobre</a></li>
                 <li><a href="../../index.html">Produtos</a></li>
                 <li><a href="./calculator.html">Calculadora de Churrasco</a></li>
                 <li><a href="./orders.html">Meus Pedidos</a></li>
-                <li><a href="./cart.html">Carrinho</a></li>
+                <li><a href="./cart.html" id="cart-nav-link" class="active" aria-current="page" aria-label="Carrinho, 2 itens">Carrinho <span class="nav-cart-count" id="nav-cart-count">2</span></a></li>
             </ul>
         </nav>
 
-        <div class="header-right">
-            <nav>
-                <a href="./company-panel.html" class="btn-painel">Painel da Empresa</a>
-                <a href="./login.html" class="btn-login"><i class="fa-regular fa-user"></i></a>
-            </nav>
-        </div>
+        <a class="profile-link" href="./login.html" aria-label="Acessar minha conta, Carlos Silva">
+            <span class="profile-copy"><strong>Carlos Silva</strong></span>
+            <span class="profile-icon" aria-hidden="true"><img src="../assets/image/icon-user-round.svg" alt=""></span>
+        </a>
     </header>
+    
+    <main class="page-main">
+        <nav class="breadcrumbs" aria-label="Trilha de navegação">
+            <a href="../../index.html">Início</a><span aria-hidden="true">/</span>
+            <span aria-current="page">Carrinho de Compras</span>
+        </nav>
+
+        <div class="page-heading">
+            <div>
+                <div class="title-line">
+                    <h1>Meu Carrinho de Carnes</h1>
+                    <span class="heading-item-count" id="heading-item-count">2 itens</span>
+                </div>
+                <p>Cortes nobres selecionados e fracionados sob medida para seu pedido.</p>
+          
+
+        <div class="cart-layout">
+            <section class="cart-column" aria-label="Itens do carrinho">
+                <div class="craft-note">
+                    <span class="craft-icon" aria-hidden="true"><img src="../assets/image/griddy-icon.svg" alt=""></span>
+                    <div>
+                        <h2>Fracionamento Artesanal Personalizado</h2>
+                        <p>Cada peça é limpa e fatiada pelo mestre açougueiro momentos antes da expedição.</p>
+                    </div>
+                </div>
+
+                <div class="cart-items" id="cart-items" aria-live="polite"></div>
+
+                <section class="recommendations" aria-labelledby="recommendations-title">
+                    <div class="recommendations-heading">
+                        <h2 id="recommendations-title"><img src="../assets/image/icon-flame.svg" alt="" aria-hidden="true"> Complete seu churrasco artesanal</h2>
+                        <span>Sugestões do Mestre</span>
+                    </div>
+                    <div class="suggestion-list">
+                        <article class="suggestion-card">
+                            <span class="suggestion-visual salt-visual"><img src="../assets/image/salt.svg" alt="Pote de sal de parrilla com chimichurri"></span>
+                            <div class="suggestion-copy">
+                                <h3>Sal de Parrilla &amp; Chimichurri</h3>
+                                <p>Pote 350g</p>
+                                <strong>R$ 22,50</strong>
+                            </div>
+                            <button class="add-suggestion" type="button" data-add-suggestion="salt" aria-label="Adicionar Sal de Parrilla e Chimichurri ao carrinho">
+                                <img src="../assets/image/icon-plus.svg" alt="" aria-hidden="true">
+                            </button>
+                        </article>
+                        <article class="suggestion-card">
+                            <span class="suggestion-visual charcoal-visual" aria-hidden="true"><img src="../assets/image/coal.svg" alt=""></span>
+                            <div class="suggestion-copy">
+                                <h3>Carvão Ecológico Especial</h3>
+                                <p>Saco 4kg sem fumaça</p>
+                                <strong>R$ 29,90</strong>
+                            </div>
+                            <button class="add-suggestion" type="button" data-add-suggestion="charcoal" aria-label="Adicionar Carvão Ecológico Especial ao carrinho">
+                                <img src="../assets/image/icon-plus.svg" alt="" aria-hidden="true">
+                            </button>
+                        </article>
+                    </div>
+                </section>
+
+            </section>
+
+            <aside class="summary-column" aria-label="Resumo do pedido">
+                <section class="summary-card">
+                    <div class="summary-heading">
+                        <h2>Resumo do Pedido</h2>
+                    </div>
+
+                    <dl class="summary-lines">
+                        <div><dt>Quantidade deitens (<span id="summary-item-count">2</span>)</dt><dd id="summary-subtotal">R$ 132,77</dd></div>
+                        <div><dt>Estimativa de Entrega</dt><dd class="checkout-note">Calculada no checkout</dd></div>
+                        <div><dt>Embalagem Térmica c/ Gelo Gel</dt><dd>Inclusa</dd></div>
+                    </dl>
+
+                    <div class="summary-total">
+                        <div><strong>Valor Total</strong><span>Estimado p/ pesagem</span></div>
+                        <div class="total-value"><strong id="summary-total">R$ 132,77</strong><span>ou até 3x sem juros</span></div>
+                    </div>
+
+                    <p class="transparency-note"><span><strong>Nota de transparência:</strong> A pesagem final é aferida em balança certificada no corte, com tolerância máxima de ±5%. Ajustes são creditados automaticamente.</span></p>
+
+                    <button class="checkout-button" id="checkout-button" type="button">Finalizar Pedido</button>
+
+                    <div class="return-purchases">                        
+                        <a class="continue-shopping" href="../../index.html"><img src="../assets/image/icon-arrow-left.svg" alt="" aria-hidden="true"> Continuar comprando</a>
+                    </div>
+
+                    <div class="payment-security">
+                        <p>PAGAMENTO 100% PROTEGIDO</p>
+                        <div role="group" aria-label="Formas de pagamento aceitas e conexão segura">
+                            <img src="../assets/image/icon-qr-code.svg" alt="QR Code">
+                            <img src="../assets/image/icon-credit-card.svg" alt="Cartão">
+                            <img src="../assets/image/icon-wallet.svg" alt="Carteira digital">
+                            <img src="../assets/image/icon-lock-keyhole.svg" alt="Pagamento seguro">
+                        </div>
+                    </div>
+                </section>
+
+                <section class="dispatch-card">
+                    <span class="dispatch-icon" aria-hidden="true"><img src="../assets/image/icon-truck.svg" alt=""></span>
+                    <div><h2>Próxima Janela de Despacho</h2><p>Pedidos confirmados até 16h entregues hoje entre 18h e 20h em vans refrigeradas.</p></div>
+                </section>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-top">
+            <div class="footer-col footer-brand">
+                <div class="footer-logo">
+                    <img src="../assets/image/logo-ssh.svg" alt="Self Same Logo" aria-describedby="Self Same logo" aria-hidden="true">
+                </div>
+                <p>Açougue de carnes nobres, cutelaria artesanal, desossa diária de peças inteiras e câmaras de maturação Dry Aged com entrega refrigerada e peso real.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Cortes e Operação</h3>
+                <ul>
+                    <li><a href="">Linha Dry Aged</a></li>
+                    <li><a href="">Wagyu A5 Certificado</a></li>
+                    <li><a href="">Angus Reserva Especial</a></li>
+                    <li><a href="./calculator.html">Calculadora e Rendimento</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Institucional e Compliance</h3>
+                <ul>
+                    <li><a href="">Nossa História</a></li>
+                    <li><a href="">Rastreabilidade e Origem</a></li>
+                    <li><a href="">Atendimento Restaurantes e Hotéis</a></li>
+                    <li><a href="">Termos e Cadeia de Frio</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Self Same HUB. Todos os direitos reservados.</p>
+            <div class="footer-legal-links">
+                <a href="">Privacidade</a>
+                <a href="">Certificados S.I.F.</a>
+                <a href="">Termos de Uso</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <dialog class="edit-dialog" id="edit-dialog" aria-labelledby="edit-dialog-title">
+        <form method="dialog" id="edit-form">
+            <div class="dialog-heading">
+                <div><h2 id="edit-dialog-title">Personalizar seu pedido</h2><p id="edit-product-name"></p></div>
+                <button class="dialog-close" type="button" id="close-edit-dialog" aria-label="Fechar">×</button>
+            </div>
+            <label for="edit-specification">Especificação para o açougueiro</label>
+            <textarea id="edit-specification" rows="3" maxlength="160" required></textarea>
+            <div class="dialog-actions">
+                <button class="secondary-button" type="button" id="cancel-edit">Cancelar</button>
+                <button class="save-button" type="submit">Salvar especificação</button>
+            </div>
+        </form>
+    </dialog>
+
+    <div class="toast-message" id="toast-message" role="status" aria-live="polite"></div>
+
+    <template id="cart-item-template">
+        <article class="cart-item">
+            <img class="product-image" data-field="image" alt="">
+            <div class="product-content">
+                <div class="product-heading">
+                    <div class="product-info">
+                        <p class="product-category" data-field="category"></p>
+                        <h2 data-field="name"></h2>
+                        <div class="unit-price-line"><span data-field="price-prefix">Preço unitário:</span> <strong data-field="unit-price"></strong><span class="product-dot" aria-hidden="true"></span><span class="product-tag" data-field="tag"></span></div>
+                    </div>
+                    <button class="remove-item" type="button" data-action="remove" aria-label="Remover item do carrinho"><img src="../assets/image/icon-trash.svg" alt="" aria-hidden="true"></button>
+                </div>
+
+                <div class="weight-row">
+                    <label data-field="quantity-label"></label>
+                    <div class="quantity-control">
+                        <button type="button" data-action="decrease" aria-label="Diminuir quantidade">−</button>
+                        <output data-field="quantity"></output>
+                        <button type="button" data-action="increase" aria-label="Aumentar quantidade"><span aria-hidden="true">+</span></button>
+                    </div>
+                    <span class="item-subtotal"><span>Subtotal</span><strong data-field="subtotal"></strong></span>
+                </div>
+
+                <div class="specification-row">
+                    <img src="../assets/image/icon-pen-line.svg" alt="" aria-hidden="true">
+                    <div><strong data-field="spec-label"></strong><p data-field="specification"></p></div>
+                    <button type="button" data-action="edit">Editar</button>
+                </div>
+            </div>
+        </article>
+    </template>
 </body>
 
 </html>
