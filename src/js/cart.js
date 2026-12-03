@@ -6,7 +6,7 @@ const cartNavLink = document.getElementById("cart-nav-link");
 const summaryItemCount = document.getElementById("summary-item-count");
 const summarySubtotal = document.getElementById("summary-subtotal");
 const summaryTotal = document.getElementById("summary-total");
-const checkoutButton = document.getElementById("checkout-button");
+const checkoutLink = document.getElementById("checkout-link");
 const editDialog = document.getElementById("edit-dialog");
 const editForm = document.getElementById("edit-form");
 const editProductName = document.getElementById("edit-product-name");
@@ -154,7 +154,9 @@ const updateSummary = () => {
   summaryItemCount.textContent = itemCount;
   summarySubtotal.textContent = currency.format(total);
   summaryTotal.textContent = currency.format(total);
-  checkoutButton.disabled = itemCount === 0;
+  const checkoutDisabled = itemCount === 0;
+  checkoutLink.setAttribute("aria-disabled", String(checkoutDisabled));
+  checkoutLink.tabIndex = checkoutDisabled ? -1 : 0;
 
   document.querySelectorAll("[data-add-suggestion]").forEach((button) => {
     const suggestion = suggestions[button.dataset.addSuggestion];
@@ -275,10 +277,8 @@ editForm.addEventListener("submit", (event) => {
   editDialog.close();
 });
 
-checkoutButton.addEventListener("click", () => {
-  if (cartItems.length > 0) {
-    showToast("Seu pedido está pronto para seguir para a confirmação.");
-  }
+checkoutLink.addEventListener("click", (event) => {
+  if (cartItems.length === 0) event.preventDefault();
 });
 
 let remainingSeconds = 14 * 60 + 57;
