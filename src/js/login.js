@@ -18,9 +18,24 @@ loginForm.addEventListener('submit', (event) => {
     event.preventDefault();
     const username = emailInput.value.trim();
 
+    if (username.toLowerCase() === 'admin@corp') {
+        if (passwordInput.value === 'adminpassword') {
+            window.location.href = './company-panel.html';
+            return;
+        }
+
+        passwordInput.setCustomValidity('Usuário ou senha inválidos.');
+        passwordInput.reportValidity();
+        return;
+    }
+
     if (username.toLowerCase().endsWith('@corp')) {
         window.location.href = `./first-access-collaborator.html?user=${encodeURIComponent(username)}`;
     } else {
         window.location.href = '../../index.html';
     }
+});
+
+passwordInput.addEventListener('input', () => {
+    passwordInput.setCustomValidity('');
 });
