@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#fcf9f8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <title>Meu Carrinho | Selfsame-hub</title>
     <link rel="icon" type="image/svg+xml" href="../assets/image/logo-ssh.svg">
     <link rel="stylesheet" href="../css/cart.css">
@@ -22,15 +23,27 @@
                 <li><a href="./about.html">Sobre</a></li>
                 <li><a href="../../index.html">Produtos</a></li>
                 <li><a href="./calculator.html">Calculadora de Churrasco</a></li>
-                <li><a href="./orders.html">Meus Pedidos</a></li>
-                <li><a href="./cart.html" id="cart-nav-link" class="active" aria-current="page" aria-label="Carrinho, 2 itens">Carrinho <span class="nav-cart-count" id="nav-cart-count">2</span></a></li>
             </ul>
         </nav>
 
-        <a class="profile-link" href="./login.html" aria-label="Acessar minha conta, Carlos Silva">
-            <span class="profile-copy"><strong>Carlos Silva</strong></span>
-            <span class="profile-icon" aria-hidden="true"><img src="../assets/image/icon-user-round.svg" alt=""></span>
-        </a>
+        <div class="header-right">
+            <nav aria-label="Conta e carrinho">
+                <a href="./cart.html" id="cart-nav-link" class="cart-link active" aria-current="page" aria-label="Carrinho, 2 itens">
+                    <span class="cart-icon-wrapper">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="8" cy="21" r="1.5" />
+                            <circle cx="19" cy="21" r="1.5" />
+                            <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+                        </svg>
+                        <span class="nav-cart-count" id="nav-cart-count">2</span>
+                    </span>
+                </a>
+                <a class="profile-link" href="./login.html" aria-label="Acessar minha conta, Carlos Silva">
+                    <span class="profile-copy"><strong>Carlos Silva</strong></span>
+                    <span class="profile-icon" aria-hidden="true"><i class="fa-regular fa-user"></i></span>
+                </a>
+            </nav>
+        </div>
     </header>
     
     <main class="page-main">
@@ -46,7 +59,8 @@
                     <span class="heading-item-count" id="heading-item-count">2 itens</span>
                 </div>
                 <p>Cortes nobres selecionados e fracionados sob medida para seu pedido.</p>
-          
+            </div>
+        </div>
 
         <div class="cart-layout">
             <section class="cart-column" aria-label="Itens do carrinho">
@@ -100,7 +114,7 @@
                     </div>
 
                     <dl class="summary-lines">
-                        <div><dt>Quantidade deitens (<span id="summary-item-count">2</span>)</dt><dd id="summary-subtotal">R$ 132,77</dd></div>
+                        <div><dt>Quantidade de itens (<span id="summary-item-count">2</span>)</dt><dd id="summary-subtotal">R$ 132,77</dd></div>
                         <div><dt>Estimativa de Entrega</dt><dd class="checkout-note">Calculada no checkout</dd></div>
                         <div><dt>Embalagem Térmica c/ Gelo Gel</dt><dd>Inclusa</dd></div>
                     </dl>
@@ -138,48 +152,48 @@
     </main>
 
     <footer class="site-footer">
-    <div class="footer-container">
-        <div class="footer-top">
-            <div class="footer-col footer-brand">
-                <div class="footer-logo">
-                    <img src="../assets/image/logo-ssh.svg" alt="Self Same Logo" aria-describedby="Self Same logo" aria-hidden="true">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-col footer-brand">
+                    <div class="footer-logo">
+                        <img src="../assets/image/logo-ssh.svg" alt="Logo da Selfsame Hub">
+                    </div>
+                    <p>Açougue de carnes nobres, cutelaria artesanal, desossa diária de peças inteiras e câmaras de maturação Dry Aged com entrega refrigerada e peso real.</p>
                 </div>
-                <p>Açougue de carnes nobres, cutelaria artesanal, desossa diária de peças inteiras e câmaras de maturação Dry Aged com entrega refrigerada e peso real.</p>
+
+                <div class="footer-col">
+                    <h3>Cortes e Operação</h3>
+                    <ul>
+                        <li><a href="">Linha Dry Aged</a></li>
+                        <li><a href="">Wagyu A5 Certificado</a></li>
+                        <li><a href="">Angus Reserva Especial</a></li>
+                        <li><a href="./calculator.html">Calculadora e Rendimento</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Institucional e Compliance</h3>
+                    <ul>
+                        <li><a href="">Nossa História</a></li>
+                        <li><a href="">Rastreabilidade e Origem</a></li>
+                        <li><a href="">Atendimento Restaurantes e Hotéis</a></li>
+                        <li><a href="">Termos e Cadeia de Frio</a></li>
+                    </ul>
+                </div>
             </div>
 
-            <div class="footer-col">
-                <h3>Cortes e Operação</h3>
-                <ul>
-                    <li><a href="">Linha Dry Aged</a></li>
-                    <li><a href="">Wagyu A5 Certificado</a></li>
-                    <li><a href="">Angus Reserva Especial</a></li>
-                    <li><a href="./calculator.html">Calculadora e Rendimento</a></li>
-                </ul>
-            </div>
+            <div class="footer-divider"></div>
 
-            <div class="footer-col">
-                <h3>Institucional e Compliance</h3>
-                <ul>
-                    <li><a href="">Nossa História</a></li>
-                    <li><a href="">Rastreabilidade e Origem</a></li>
-                    <li><a href="">Atendimento Restaurantes e Hotéis</a></li>
-                    <li><a href="">Termos e Cadeia de Frio</a></li>
-                </ul>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Self Same HUB. Todos os direitos reservados.</p>
+                <div class="footer-legal-links">
+                    <a href="">Privacidade</a>
+                    <a href="">Certificados S.I.F.</a>
+                    <a href="">Termos de Uso</a>
+                </div>
             </div>
         </div>
-
-        <div class="footer-divider"></div>
-
-        <div class="footer-bottom">
-            <p>&copy; 2026 Self Same HUB. Todos os direitos reservados.</p>
-            <div class="footer-legal-links">
-                <a href="">Privacidade</a>
-                <a href="">Certificados S.I.F.</a>
-                <a href="">Termos de Uso</a>
-            </div>
-        </div>
-    </div>
-</footer>
+    </footer>
 
     <dialog class="edit-dialog" id="edit-dialog" aria-labelledby="edit-dialog-title">
         <form method="dialog" id="edit-form">

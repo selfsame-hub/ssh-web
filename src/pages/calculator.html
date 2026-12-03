@@ -12,24 +12,31 @@
 
 <body>
     <header class="main-header">
-        <div class="logo-area">
-            <img src="../assets/image/logo-ssh.svg" alt="Logo da empresa" class="logo-img">
-        </div>
+        <a class="logo-area" href="../../index.html" aria-label="Selfsame-hub — início">
+            <img src="../assets/image/logo-ssh.svg" alt="Selfsame-hub" class="logo-img">
+        </a>
 
         <nav class="nav-links">
             <ul>
                 <li><a href="./about.html">Sobre</a></li>
                 <li><a href="../../index.html">Produtos</a></li>
                 <li><a href="./calculator.html">Calculadora de Churrasco</a></li>
-                <li><a href="./orders.html">Meus Pedidos</a></li>
-                <li><a href="./cart.html">Carrinho</a></li>
             </ul>
         </nav>
 
         <div class="header-right">
             <nav>
-                <a href="./company-panel.html" class="btn-painel">Painel da Empresa</a>
-                <a href="./login.html" class="btn-login"><i class="fa-regular fa-user"></i></a>
+                <a href="./cart.html" id="cart-nav-link" class="cart-link" aria-label="Carrinho, 2 itens">
+                    <span class="cart-icon-wrapper">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="8" cy="21" r="1.5" />
+                            <circle cx="19" cy="21" r="1.5" />
+                            <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+                        </svg>
+                        <span class="nav-cart-count" id="nav-cart-count">2</span>
+                    </span>
+                </a>
+                <a href="./login.html" class="btn-login" aria-label="Acessar minha conta"><i class="fa-regular fa-user" aria-hidden="true"></i></a>
             </nav>
         </div>
     </header>
@@ -398,7 +405,7 @@
         </div>
     </section>
 
-    <footer class="site-footer">
+    <footer class="site-footer site-footer--calculator">
         <div class="container">
 
             <div class="footer-top">
