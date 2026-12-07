@@ -50,6 +50,325 @@
       </ul>
     </nav>
   </section>
+
+
+  <div class="main-wrapper">
+
+
+    <header class="topbar">
+      <div class="search-global">
+        <img src="../assets/image/icon-magnifying-glass.svg" alt="Buscar" class="icon-img">
+        <input type="text" placeholder="Buscar corte, lote, pedido ou cliente...">
+      </div>
+
+      <div class="topbar-actions">
+        <button class="btn-icon-notificacao" aria-label="Notificações">
+          <img src="../assets/image/icon-bell.svg" alt="Notificações" class="icon-img">
+          <span class="badge-dot"></span>
+        </button>
+        <button class="btn-perfil" aria-label="Perfil do usuário">
+          <img src="../assets/image/icon-user-round.svg" alt="Perfil" class="icon-img-perfil">
+        </button>
+      </div>
+    </header>
+
+    <main class="content-area">
+
+      <section class="page-header">
+        <div class="page-title-group">
+          <h1>Gestão de Pedidos &amp; Frigorífico</h1>
+          <p>Conferência de balança, cadeia de frio (-2°C a 2°C) e expedição técnica.</p>
+        </div>
+
+        <div class="page-header-actions">
+          <div class="status-balanca">
+            <span>Balança Toledo Conectada</span>
+          </div>
+          <button class="btn-primary-action">Lote de Etiquetas S.I.F.</button>
+        </div>
+      </section>
+
+      <section class="kpi-grid">
+        <div class="kpi-card">
+          <span class="kpi-label">NOVOS HOJE</span>
+          <strong class="kpi-value text-dark">18</strong>
+          <span class="kpi-sub">Aguardando separação</span>
+        </div>
+
+        <div class="kpi-card">
+          <span class="kpi-label">EM PESAGEM / CORTE</span>
+          <strong class="kpi-value text-amber">07</strong>
+          <span class="kpi-sub">Mesa 1 e Mesa 3</span>
+        </div>
+
+        <div class="kpi-card">
+          <span class="kpi-label">EMBALADOS &amp; FRIO</span>
+          <strong class="kpi-value text-teal">05</strong>
+          <span class="kpi-sub">Câmara 02 (-1.4°C)</span>
+        </div>
+
+        <div class="kpi-card">
+          <span class="kpi-label">EM ROTA FRIGO</span>
+          <strong class="kpi-value text-amber">06</strong>
+          <span class="kpi-sub">3 frotas ativas</span>
+        </div>
+
+        <div class="kpi-card">
+          <span class="kpi-label">ENTREGUES</span>
+          <strong class="kpi-value text-dark">124</strong>
+          <span class="kpi-sub">Ciclo atual 100% S.I.F.</span>
+        </div>
+      </section>
+
+      <section class="filter-bar">
+        <div class="filter-search">
+          <img src="../assets/image/icon-magnifying-glass.svg" alt="Filtrar" class="icon-img-sm">
+          <input type="text" placeholder="Filtrar por #SSH-..., cliente, CPF ou lote de carne...">
+        </div>
+
+        <select class="filter-select">
+          <option>Hoje (Últimas 24h)</option>
+          <option>Últimos 7 dias</option>
+        </select>
+
+        <select class="filter-select">
+          <option>Pagamento: Todos</option>
+          <option>PIX Aprovado</option>
+          <option>Cartão</option>
+          <option>Faturado</option>
+        </select>
+
+        <select class="filter-select">
+          <option>Logística: Todas as Etapas</option>
+          <option>Em Pesagem</option>
+          <option>Câmara Fria</option>
+        </select>
+      </section>
+
+      <section class="workspace-grid">
+
+        <div class="orders-card">
+          <div class="orders-card-header">
+            <h2>Despachos em Andamento</h2>
+            <span class="badge-registros">31 Registros</span>
+          </div>
+
+          <div class="table-wrapper">
+            <table class="orders-table">
+              <thead>
+                <tr>
+                  <th>PEDIDO &amp; HORÁRIO</th>
+                  <th>CLIENTE &amp; TIER</th>
+                  <th>CORTES &amp; BALANÇA IPEM</th>
+                  <th class="text-right">TOTAL / PGTO</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="row-active">
+                  <td class="col-pedido">
+                    <strong>#SSH-2024-8902</strong>
+                    <span>14:28 · Hoje</span>
+                  </td>
+                  <td class="col-cliente">
+                    <strong>Dr. Ricardo Silveira</strong>
+                    <span>(11) 98722-1094</span>
+                  </td>
+                  <td class="col-cortes">
+                    <div class="corte-item">
+                      <span>Picanha Wagyu A5</span>
+                      <strong class="peso-destaque">1,320 kg</strong>
+                    </div>
+                    <div class="corte-item sub">
+                      <span>Prime Rib Angus Reserva</span>
+                      <span>0,890 kg</span>
+                    </div>
+                  </td>
+                  <td class="col-total text-right">
+                    <strong>R$ 584,30</strong>
+                    <span class="status-pgto aprovado">PIX Aprovado</span>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="col-pedido">
+                    <strong>#SSH-2024-8901</strong>
+                    <span>14:02 · Hoje</span>
+                  </td>
+                  <td class="col-cliente">
+                    <strong>Helena Albuquerque</strong>
+                    <span>(11) 97103-9944</span>
+                  </td>
+                  <td class="col-cortes">
+                    <div class="corte-item">
+                      <span>Bife de Chorizo Hereford</span>
+                      <strong class="peso-destaque">2,150 kg</strong>
+                    </div>
+                    <div class="corte-item sub">
+                      <span>Linguiça Artesanal com Provolone</span>
+                      <span>1,000 kg</span>
+                    </div>
+                  </td>
+                  <td class="col-total text-right">
+                    <strong>R$ 342,10</strong>
+                    <span class="status-pgto">Cartão (Mastercard)</span>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="col-pedido">
+                    <strong>#SSH-2024-8898</strong>
+                    <span>13:10 · Hoje</span>
+                  </td>
+                  <td class="col-cliente">
+                    <strong>Restaurante Fogo Nobre</strong>
+                    <span>(11) 3209-4400</span>
+                  </td>
+                  <td class="col-cortes">
+                    <div class="corte-item">
+                      <span>Tomahawk Dry-Aged 45d</span>
+                      <strong class="peso-destaque">4,800 kg</strong>
+                    </div>
+                    <div class="corte-item sub">
+                      <span>Short Rib Black Angus</span>
+                      <span>3,250 kg</span>
+                    </div>
+                  </td>
+                  <td class="col-total text-right">
+                    <strong>R$ 1.890,00</strong>
+                    <span class="status-pgto">Faturado D+15</span>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="col-pedido">
+                    <strong>#SSH-2024-8903</strong>
+                    <span>14:41 · Recente</span>
+                  </td>
+                  <td class="col-cliente">
+                    <strong>Fernanda C. Prado</strong>
+                    <span>(11) 96455-8812</span>
+                  </td>
+                  <td class="col-cortes">
+                    <div class="corte-item">
+                      <span>Ancho de Novilho Precoce</span>
+                      <span class="peso-est">Est. 1,500 kg</span>
+                    </div>
+                  </td>
+                  <td class="col-total text-right">
+                    <strong>R$ 215,90</strong>
+                    <span class="status-pgto aprovado">Cartão Aprovado</span>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td class="col-pedido">
+                    <strong>#SSH-2024-8890</strong>
+                    <span>11:15 · Hoje</span>
+                  </td>
+                  <td class="col-cliente">
+                    <strong>Marcelo S. Fagundes</strong>
+                    <span>(11) 98110-3301</span>
+                  </td>
+                  <td class="col-cortes">
+                    <div class="corte-item">
+                      <span>Kit Churrasco Prime 4 Cortes</span>
+                      <strong class="peso-destaque">4,200 kg</strong>
+                    </div>
+                  </td>
+                  <td class="col-total text-right">
+                    <strong>R$ 498,00</strong>
+                    <span class="status-pgto aprovado">PIX Liquefeito</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="table-footer">
+            <span class="pagination-info">Exibindo 1 a 5 de 31 pedidos ativos na esteira fria</span>
+            <div class="pagination-controls">
+              <button class="page-btn" disabled>Anterior</button>
+              <button class="page-btn active">1</button>
+              <button class="page-btn">2</button>
+              <button class="page-btn">3</button>
+              <button class="page-btn">Próxima</button>
+            </div>
+          </div>
+        </div>
+
+        <aside class="order-detail-panel">
+          <div class="detail-header">
+            <h3>#SSH-2024-8902</h3>
+            <button class="btn-close-detail" aria-label="Fechar painel">&times;</button>
+          </div>
+
+          <div class="telemetry-grid">
+            <div class="telemetry-box temp">
+              <span class="telemetry-label">TEMPERATURA ATUAL</span>
+              <strong class="telemetry-value">Estável</strong>
+            </div>
+            <div class="telemetry-box">
+              <span class="telemetry-label">TARA / BALANÇA TOLEDO</span>
+              <strong class="telemetry-value">2,210 kg <span>aferido</span></strong>
+            </div>
+          </div>
+
+          <div class="detail-section">
+            <h4 class="detail-section-title">CONFERÊNCIA DE CORTES DO PEDIDO</h4>
+
+            <div class="cut-check-card">
+              <span class="cut-name">Picanha Wagyu A5</span>
+              <div class="cut-meta">
+                <strong>1,320 kg</strong>
+                <span>R$ 396,00</span>
+              </div>
+            </div>
+
+            <div class="cut-check-card">
+              <span class="cut-name">Prime Rib Angus Reserva</span>
+              <div class="cut-meta">
+                <strong>0,890 kg</strong>
+                <span>R$ 188,30</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-section">
+            <h4 class="detail-section-title">CHECKLIST SANITÁRIO S.I.F.</h4>
+
+            <label class="checkbox-row">
+              <input type="checkbox" checked>
+              <span>Vácuo hermético verificado (zero microfissuras)</span>
+            </label>
+
+            <label class="checkbox-row">
+              <input type="checkbox" checked>
+              <span>Etiqueta com rastreabilidade de lote e data de abate</span>
+            </label>
+
+            <label class="checkbox-row">
+              <input type="checkbox">
+              <span>Gel térmico atóxico inserido na caixa isotérmica</span>
+            </label>
+          </div>
+
+          <div class="delivery-box">
+            <div class="delivery-header">
+              <strong>Destino de Entrega</strong>
+              <span class="distance-tag">4.8 km da câmara</span>
+            </div>
+            <p class="delivery-address">Al. dos Guatás, 1420 - Bloco B, Apto 82 · Planalto Paulista, SP</p>
+            <p class="delivery-note">Recebimento: Portaria 24h com refrigeração temporária</p>
+          </div>
+
+          <button class="btn-advance-stage">
+            Avançar para Câmara Fria
+          </button>
+        </aside>
+
+      </section>
+    </main>
+  </div>
 </body>
 
 </html>
