@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Revise seu pedido, escolha a entrega e confira o pagamento.">
+    <meta name="theme-color" content="#fcf9f8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <title>Finalizar Pedido | Selfsame Hub</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/image/logo-ssh.svg">
+    <link rel="stylesheet" href="../css/checkout.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <a class="logo-area" href="../../index.html" aria-label="Selfsame Hub, início">
+            <img src="../assets/image/logo-ssh.svg" alt="Selfsame Hub" class="logo-img">
+        </a>
+
+        <nav class="nav-links" aria-label="Navegação principal">
+            <ul>
+                <li><a href="./about.html">Sobre</a></li>
+                <li><a href="../../index.html">Produtos</a></li>
+                <li><a href="./calculator.html">Calculadora de Churrasco</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-right">
+            <nav aria-label="Conta e carrinho">
+                <a href="./cart.html" class="cart-link" aria-label="Carrinho, 2 itens">
+                    <span class="cart-icon-wrapper">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="8" cy="21" r="1.5" />
+                            <circle cx="19" cy="21" r="1.5" />
+                            <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+                        </svg>
+                        <span class="nav-cart-count">2</span>
+                    </span>
+                </a>
+                <a class="profile-link" href="./login.html" aria-label="Acessar minha conta, Carlos Silva">
+                    <span class="profile-copy"><strong>Carlos Silva</strong></span>
+                    <span class="profile-icon" aria-hidden="true"><i class="fa-regular fa-user"></i></span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="checkout-page">
+        <a class="back-link" href="./cart.html">
+            <span class="back-icon" aria-hidden="true"></span>
+            Voltar
+        </a>
+
+        <section class="checkout-card order-summary" aria-labelledby="summary-title">
+            <header class="summary-header">
+                <div>
+                    <h1 id="summary-title">Itens Selecionados</h1>
+                </div>
+                <span class="item-count">2 itens</span>
+            </header>
+
+            <ul class="product-list">
+                <li class="product-row">
+                    <img class="product-image" src="../assets/image/ribeye.svg"
+                        alt="Bife de Ancho Angus Prime com alto nível de marmoreio">
+                    <div class="product-details">
+                        <h2>Ojo de Bife Angus Prime</h2>
+                        <p>Espessura: 30 mm (2 unidades)</p>
+                        <p>0,800 kg x R$ 123,50/kg</p>
+                    </div>
+                    <strong class="product-price">R$ 98,80</strong>
+                </li>
+                <li class="product-row">
+                    <img class="product-image" src="../assets/image/pork-sausage.svg"
+                        alt="Linguiça artesanal de pernil em bandeja">
+                    <div class="product-details">
+                        <h2>Linguiça Artesanal com Chimichurri</h2>
+                        <p>Embalagem a vácuo 500 g</p>
+                        <p>0,500 kg x R$ 83,50/kg</p>
+                    </div>
+                    <strong class="product-price">R$ 41,75</strong>
+                </li>
+            </ul>
+
+            <dl class="price-summary">
+                <div><dt>Subtotal dos Cortes</dt><dd>R$ 140,55</dd></div>
+                <div><dt>Frete Térmico Especializado</dt><dd>R$ 15,00</dd></div>
+                <div class="discount-line">
+                    <dt><img src="../assets/image/sell.svg" alt="" aria-hidden="true"> Desconto Pix (5%)</dt>
+                    <dd>- R$ 7,78</dd>
+                </div>
+            </dl>
+
+            <div class="grand-total">
+                <div>
+                    <strong>VALOR FINAL</strong>
+                    <span>Tributos e corte inclusos</span>
+                </div>
+                <strong>R$ 147,77</strong>
+            </div>
+        </section>
+
+        <section class="checkout-card delivery-section" aria-labelledby="delivery-title">
+            <header class="section-heading">
+                <div>
+                    <p class="section-eyebrow">PASSO 1 DE 2</p>
+                    <h2 id="delivery-title">Como deseja receber seu pedido?</h2>
+                </div>
+                <span class="heading-icon" aria-hidden="true">
+                    <img src="../assets/image/icon-truck.svg" alt="">
+                </span>
+            </header>
+
+            <div class="delivery-options">
+                <article class="delivery-option is-selected" aria-label="Entrega agendada, opção selecionada">
+                    <div class="option-topline">
+                        <span class="option-badge">
+                            <img src="../assets/image/snowflake.svg" alt="" aria-hidden="true">
+                            REFRIGERADO
+                        </span>
+                        <span class="selection-mark" aria-hidden="true">
+                            <img src="../assets/image/check-circle.svg" alt="">
+                        </span>
+                    </div>
+                    <h3>Entrega Agendada</h3>
+                    <p>Veículo refrigerado homologado com monitoramento térmico contínuo.</p>
+                    <div class="delivery-detail">
+                        <span>Taxa de Frete</span>
+                        <span><img src="../assets/image/icon-truck.svg" alt="" aria-hidden="true"> R. das Figueiras, 450 - SP</span>
+                        <strong>R$ 15,00</strong>
+                    </div>
+                </article>
+
+                <article class="delivery-option" aria-label="Retirada no açougue">
+                    <div class="option-topline">
+                        <span class="option-badge pickup-badge">
+                            <img src="../assets/image/icon-shopping-bag.svg" alt="" aria-hidden="true">
+                            BALCÃO EXPRESS
+                        </span>
+                        <span class="selection-mark" aria-hidden="true"></span>
+                    </div>
+                    <h3>Retirada no Açougue</h3>
+                    <p>Pronto para retirada sem filas na unidade matriz com embalagem a vácuo.</p>
+                    <div class="delivery-detail">
+                        <span>Taxa de Retirada</span>
+                        <span><img src="../assets/image/icon-shopping-bag.svg" alt="" aria-hidden="true"> Unidade Jardins • Balcão 02</span>
+                        <strong class="free-label">Grátis</strong>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="checkout-card payment-section" aria-labelledby="payment-title">
+            <header class="payment-header">
+                <div class="payment-heading-copy">
+
+                    <div>
+                        <h2 id="payment-title">Pagamento</h2>
+                    </div>
+                </div>
+                <span class="secure-badge">
+                    <img src="../assets/image/icon-lock-keyhole.svg" alt="" aria-hidden="true">
+                    Ambiente Criptografado
+                </span>
+            </header>
+
+            <div class="payment-tabs" role="tablist" aria-label="Formas de pagamento">
+                <button class="payment-tab is-active" type="button" role="tab" aria-selected="true">
+                    <img src="../assets/image/icon-qr-code.svg" alt="" aria-hidden="true">
+                    <span><strong>Pix Instantâneo</strong><small>5% DE DESCONTO</small></span>
+                </button>
+                <button class="payment-tab" type="button" role="tab" aria-selected="false">
+                    <img src="../assets/image/icon-credit-card.svg" alt="" aria-hidden="true">
+                    <span><strong>Cartão de Crédito</strong><small>Até 3x sem juros</small></span>
+                </button>
+                <button class="payment-tab" type="button" role="tab" aria-selected="false">
+                    <img src="../assets/image/business.svg" alt="" aria-hidden="true">
+                    <span><strong>Faturado Empresa</strong><small>CNPJ</small></span>
+                </button>
+            </div>
+
+            <div class="payment-content">
+                <div class="payment-total">
+                    <span class="payment-total-icon" aria-hidden="true">
+                        <img src="../assets/image/icon-wallet.svg" alt="">
+                    </span>
+                    <div>
+                        <span>Total com 5% de abatimento de tesouraria</span>
+                        <strong>R$ 147,77</strong>
+                        <del>R$ 155,55</del>
+                    </div>
+                    <span class="expiration">
+                        <img src="../assets/image/schedule.svg" alt="" aria-hidden="true">
+                        Expira em: <strong>14:40</strong>
+                    </span>
+                </div>
+
+                <div class="pix-panel">
+                    <figure class="qr-code">
+                        <img src="../assets/image/qrcode.svg"
+                            alt="Código QR">
+                        <figcaption>Aponte a câmera</figcaption>
+                    </figure>
+                    <div class="pix-instructions">
+                        <label for="pix-code">Código Pix Copia e Cola:</label>
+                        <div class="pix-code-row">
+                            <code id="pix-code">00020126580014br.gov.bcb.pix0136selfsamehub-4920-84920-14777</code>
+                            <button class="copy-button" type="button">
+                                <img src="../assets/image/content-copy.svg" alt="" aria-hidden="true">
+                                Copiar
+                            </button>
+                        </div>
+                        <ol class="instruction-list">
+                            <li>Abra o aplicativo de sua instituição financeira</li>
+                            <li>Selecione Pix Copia e Cola ou aponte a câmera</li>
+                            <li>A confirmação é imediata na esteira da desossa</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <button class="confirm-payment" type="button">
+                    Confirmar Pagamento
+                </button>
+
+                <ul class="security-list" aria-label="Certificações de segurança">
+                    <li><img src="../assets/image/icon-lock-keyhole.svg" alt="" aria-hidden="true"> Certificado SSL</li>
+                    <li><img src="../assets/image/verified-user.svg" alt="" aria-hidden="true"> Garantia</li>
+
+                </ul>
+            </div>
+        </section>
+
+        <section class="checkout-card order-tracking" aria-labelledby="tracking-title">
+            <header class="tracking-header">
+                <span class="order-icon" aria-hidden="true">
+                    <img src="../assets/image/receipt-long.svg" alt="">
+                </span>
+                <div class="tracking-title">
+                    <h2 id="tracking-title">Pedido #SH-84920 </h2>
+                    <p>Realizado hoje às 10:14 • Origem: Frigorífico Selfsame Matriz</p>
+                </div>
+                <div class="delivery-window">
+                    <span>JANELA PREVISTA</span>
+                    <strong>11:45 às 12:30</strong>
+                </div>
+            </header>
+
+            <ol class="order-timeline" aria-label="Etapas do pedido">
+                <li class="timeline-step is-complete">
+                    <span class="step-marker" aria-hidden="true">✓</span>
+                    <strong>1. Recebido</strong>
+                    <span>10:14 (Aprovado)</span>
+                </li>
+                <li class="timeline-step is-current" aria-current="step">
+                    <span class="step-marker" aria-hidden="true">
+                        <img src="../assets/image/griddy-icon.svg" alt="">
+                    </span>
+                    <strong>2. Em Preparação</strong>
+                    <span>Na Bancada</span>
+                </li>
+                <li class="timeline-step">
+                    <span class="step-marker" aria-hidden="true">3</span>
+                    <strong>3. Pronto</strong>
+                    <span>Selagem a vácuo</span>
+                </li>
+                <li class="timeline-step">
+                    <span class="step-marker" aria-hidden="true">4</span>
+                    <strong>4. Em Rota</strong>
+                    <span>Van refrigerada</span>
+                </li>
+                <li class="timeline-step">
+                    <span class="step-marker" aria-hidden="true">5</span>
+                    <strong>5. Entregue</strong>
+                    <span>Ao destinatário</span>
+                </li>
+            </ol>
+
+
+            <div class="people-cards">
+                <article class="person-card">
+                    <span class="person-icon" aria-hidden="true">
+                        <img src="../assets/image/icon-user-round.svg" alt="">
+                    </span>
+                    <div>
+                        <span>DESTINATÁRIO</span>
+                        <h3>Carlos Silva</h3>
+                        <p>R. das Figueiras, 450 - Ap 82</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-col footer-brand">
+                    <div class="footer-logo">
+                        <img src="../assets/image/logo-ssh.svg" alt="Logo da Selfsame Hub">
+                    </div>
+                    <p>Açougue de carnes nobres, cutelaria artesanal, desossa diária de peças inteiras e câmaras de maturação Dry Aged com entrega refrigerada e peso real.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Cortes e Operação</h3>
+                    <ul>
+                        <li><a href="../../index.html">Linha Dry Aged</a></li>
+                        <li><a href="../../index.html">Wagyu A5 Certificado</a></li>
+                        <li><a href="../../index.html">Angus Reserva Especial</a></li>
+                        <li><a href="./calculator.html">Calculadora e Rendimento</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Institucional e Compliance</h3>
+                    <ul>
+                        <li><a href="./about.html">Nossa História</a></li>
+                        <li><a href="./about.html">Rastreabilidade e Origem</a></li>
+                        <li><a href="./about.html">Atendimento Restaurantes e Hotéis</a></li>
+                        <li><a href="./about.html">Termos e Cadeia de Frio</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-divider"></div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Self Same HUB. Todos os direitos reservados.</p>
+                <div class="footer-legal-links">
+                    <a href="./about.html">Privacidade</a>
+                    <a href="./about.html">Certificados S.I.F.</a>
+                    <a href="./about.html">Termos de Uso</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
