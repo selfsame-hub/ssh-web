@@ -189,6 +189,10 @@ button {
     background: #f3f0ef;
 }
 
+.product-image--contain {
+    object-fit: contain;
+}
+
 .product-content {
     min-width: 0;
     display: grid;

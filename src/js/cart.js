@@ -23,8 +23,8 @@ const cartItems = [
     id: "picanha",
     category: "BOVINOS NOBRES",
     name: "Picanha Nobre Bovina",
-    image: "../assets/image/ribeye-photo.svg",
-    imageAlt: "Picanha bovina Angus Gold",
+    image: "../assets/image/culotte-steak.svg",
+    imageAlt: "Picanha Nobre Bovina fatiada sobre tábua de madeira",
     unitPrice: 69.9,
     quantity: 1.5,
     unit: "kg",
@@ -37,8 +37,8 @@ const cartItems = [
     id: "linguica",
     category: "SUÍNOS • RECEITA DA CASA",
     name: "Linguiça Artesanal de Pernil",
-    image: "../assets/image/artisanal-sausage.svg",
-    imageAlt: "Linguiça artesanal de pernil",
+    image: "../assets/image/pork-sausage.svg",
+    imageAlt: "Linguiça artesanal de pernil em bandeja",
     unitPrice: 34.9,
     quantity: 0.8,
     unit: "kg",
@@ -54,9 +54,8 @@ const suggestions = {
     id: "sal-parrilla",
     category: "ACOMPANHAMENTOS",
     name: "Sal de Parrilla & Chimichurri",
-    image: "../assets/image/icon-salt.svg",
+    image: "../assets/image/salt.svg",
     imageAlt: "Sal de Parrilla e Chimichurri",
-    imageIcon: true,
     unitPrice: 22.5,
     quantity: 1,
     unit: "un",
@@ -69,9 +68,9 @@ const suggestions = {
     id: "carvao-ecologico",
     category: "ACOMPANHAMENTOS",
     name: "Carvão Ecológico Especial",
-    image: "../assets/image/icon-flame.svg",
+    image: "../assets/image/coal.svg",
     imageAlt: "Carvão ecológico para churrasco",
-    imageIcon: true,
+    imageFit: "contain",
     unitPrice: 29.9,
     quantity: 1,
     unit: "un",
@@ -101,6 +100,7 @@ const createCartCard = (item) => {
   image.src = item.image;
   image.alt = item.imageAlt;
   image.classList.toggle("product-image--icon", Boolean(item.imageIcon));
+  image.classList.toggle("product-image--contain", item.imageFit === "contain");
   setField(card, "category", item.category);
   setField(card, "name", item.name);
   setField(card, "unit-price", `${currency.format(item.unitPrice)}/${item.unit}`);
