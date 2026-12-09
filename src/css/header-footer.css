@@ -53,13 +53,16 @@ header{
     text-decoration: none;
     font-family: var(--font-family-main);
     font-size: var(--font-body-lg-size);
-    color: var(--Marrom-escuro);
+    color: var(--color-on-surface);
     white-space: nowrap;
     transition: 0.3s;
 }
 
-.nav-links a:hover,
 .nav-links a.active {
+    color: var(--color-on-surface);
+}
+
+.nav-links a:hover {
     color: var(--color-primary);
 }
 
