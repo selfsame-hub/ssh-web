@@ -28,8 +28,7 @@ header{
 }
 
 .logo-img {
-    width: 42px;
-    height: 42px;
+    height: 70px;
     object-fit: contain;
 }
 
@@ -219,7 +218,7 @@ header{
 }
 
 .footer-logo img {
-    height: 28px;
+    height: 55px;
     width: auto;
 }
 
@@ -384,7 +383,7 @@ header{
 
 .rodape-logo-img {
     width: auto;
-    height: 32px;
+    height: 55px;
     display: block;
     margin-bottom: 14px;
 }
