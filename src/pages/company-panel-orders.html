@@ -13,21 +13,17 @@
 
   <section class="sidebar" id="sidebar">
     <div class="sidebar-header">
-      <button class="menu-toggle" id="menuToggle" title="Expandir/Recolher menu"
-        aria-label="Expandir ou recolher menu lateral">
-        <img src="../assets/image/icon-kabad.svg" alt="Menu" class="icon-menu">
+      <a class="brand-link" href="./company-panel.html" title="Ir para o Dashboard"
+        aria-label="Ir para o Dashboard">
+        <img src="../assets/image/logo.svg" alt="" class="brand-logo">
+      </a>
+      <button type="button" class="menu-toggle" id="menuToggle" title="Recolher menu lateral"
+        aria-label="Recolher menu lateral" aria-expanded="true" aria-controls="sidebar-nav">
+        <span class="menu-toggle-icon" aria-hidden="true"></span>
       </button>
-
-      <div class="brand">
-        <img src="../assets/image/logo-ssh.svg" alt="Logo Self Same" class="brand-logo">
-        <div class="brand-text">
-          <span class="brand-title">Self Same</span>
-          <span class="brand-subtitle">HUB CARNES NOBRES</span>
-        </div>
-      </div>
     </div>
 
-    <nav class="sidebar-nav">
+    <nav class="sidebar-nav" id="sidebar-nav">
       <ul>
         <li>
           <a href="./company-panel.html" class="nav-item active" data-target="dashboard" title="Dashboard">

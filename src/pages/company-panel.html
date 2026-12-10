@@ -14,24 +14,17 @@
 
     <section class="sidebar" id="sidebar">
         <div class="sidebar-header">
-            <button class="menu-toggle" id="menuToggle" title="Expandir/Recolher menu"
-                aria-label="Expandir ou recolher menu lateral">
-                <img src="../assets/image/icon-kabad.svg" alt="Menu" class="icon-menu"
-                    aria-describedby="Menu para expandir ou recolher menu lateral"
-                    aria-label="Menu para expandir ou recolher menu lateral">
+            <a class="brand-link" href="./company-panel.html" title="Ir para o Dashboard"
+                aria-label="Ir para o Dashboard">
+                <img src="../assets/image/logo.svg" alt="" class="brand-logo">
+            </a>
+            <button type="button" class="menu-toggle" id="menuToggle" title="Recolher menu lateral"
+                aria-label="Recolher menu lateral" aria-expanded="true" aria-controls="sidebar-nav">
+                <span class="menu-toggle-icon" aria-hidden="true"></span>
             </button>
-
-            <div class="brand">
-                <img src="../assets/image/logo-ssh.svg" alt="Logo Self Same" class="brand-logo"
-                    aria-label="Logo da empresa" aria-describedby="Logo da empresa">
-                <div class="brand-text">
-                    <span class="brand-title">Self Same</span>
-                    <span class="brand-subtitle">HUB CARNES NOBRES</span>
-                </div>
-            </div>
         </div>
 
-        <nav class="sidebar-nav">
+        <nav class="sidebar-nav" id="sidebar-nav">
             <ul>
                 <li>
                     <a href="./company-panel.html" class="nav-item active" data-target="dashboard" title="Dashboard">
@@ -62,7 +55,7 @@
 
         <header class="topbar">
             <div class="topbar-left">
-                <img src="../assets/image/logo-ssh.svg" alt="Logótipo Self Same" class="topbar-mini-logo">
+                <img src="../assets/image/logo.svg" alt="Logótipo Self Same" class="topbar-mini-logo">
 
                 <div class="search-box">
                     <img src="../assets/image/icon-magnifying-glass.svg" alt="Pesquisar" class="icon-search">
